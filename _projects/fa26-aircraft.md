@@ -14,7 +14,7 @@ technologies:
 </p>
 
 <object
-  data="{{ '/assets/pdfs/MAE_3260_Final_Group_Work_Report.pdf' | relative_url }}"
+  data="{{ '/assets/pdfs/aircraft.pdf' | relative_url }}"
   type="application/pdf"
   width="100%"
   height="800px">
