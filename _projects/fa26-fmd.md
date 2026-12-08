@@ -11,11 +11,14 @@ pagestyle: empty
 
 We are taking apart a leaf blower.
 
-<video width="100%" controls muted playsinline poster="assets/FMD_teardown.mov">
-  <source src="assets/videos/demo.mp4" type="video/mp4">
-  Your browser doesn't support embedded video.
+<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+  <iframe src="[https://youtu.be/b0a3VRNUYTk](https://youtu.be/b0a3VRNUYTk)"
+          style="position:absolute; top:0; left:0; width:100%; height:100%;"
+          frameborder="0" allowfullscreen></iframe>
+</div>
 
-<video width="100%" controls muted playsinline poster="assets/FMD_video_final.mp4">
-  <source src="assets/videos/demo.mp4" type="video/mp4">
-  Your browser doesn't support embedded video.
-</video>
+<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+  <iframe src="[https://youtu.be/oatxBPSt3dg](https://youtu.be/oatxBPSt3dg)"
+          style="position:absolute; top:0; left:0; width:100%; height:100%;"
+          frameborder="0" allowfullscreen></iframe>
+</div>
