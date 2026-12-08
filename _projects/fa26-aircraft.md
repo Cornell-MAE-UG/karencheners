@@ -20,6 +20,6 @@ technologies:
   height="800px">
   <p>
     Your browser can't display the PDF inline.
-    <a href="{{ '/assets/MAE_3260_Final_Group_Work_Report.pdf' | relative_url }}">Download the report</a>.
+    <a href="{{ '/assets/aircraft.pdf' | relative_url }}">Download the report</a>.
   </p>
 </object>
