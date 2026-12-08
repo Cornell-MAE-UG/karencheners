@@ -9,7 +9,7 @@ papersize: letter
 pagestyle: empty
 --- 
 
-We are taking apart a leaf blower.
+We are taking apart a leaf blower. I contributed to modeling the leaf blower as a nozzle with an inviscid actuator disk, and I found the pressure jump in the two regions of the nozzle. I also found the specific speed and specific speed of the fan and verified it as an axial fian.
 
 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
   <iframe src="[https://youtu.be/b0a3VRNUYTk](https://youtu.be/b0a3VRNUYTk)"
